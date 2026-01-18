@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+    
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <span class="icon-logo">L</span>
+            <li>LearnCSS</li>
+        </div>
+        <input type="checkbox" id="menu-toggle">
+        <label for="menu-toggle" class="menu-icon">
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
+        <nav class="menu">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>    
+    <main>
+        <section id="home" class="home">
+            <img src="img/tag.png" alt="Img">
+            <div class="content">
+                <h2>Learn Modern Web Design</h2>
+                <p>Master HTML, CSS, and responsive design with our comprehensive educational platform. Build beautiful, functional websites from scratch using semantic markup and modern CSS techniques.</p>
+                <button class="button-home">Get Started</button>
+            </div>
+        </section>
+
+        <section id="services" class="services">
+            <div class="start-session">
+                <h3 class="title-section">What You'll Learn</h3>
+                <p class="p-section">Our comprehensive curriculum covers all essential web development skills</p>
+            </div>
+            <div class="card-section">
+                <div class="card">
+                    <div class="content-card">
+                        <img class="img-htmlfundamentals" src="img/htmlfundamentals.png" alt="css">
+                        <h4 class="title-card">HTML Fundamentals</h4>
+                        <p class="p-card">Build solid foundations with semantic HTML structure and accessibility best practices.</p>
+                        <ul id="list-css">
+                            <li>Semantic elements</li>
+                            <li>Forms and validation</li>
+                            <li>Accessibility (ARIA)</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="content-card">
+                        <img class="img-moderncss" src="img/moderncss.png" alt="modern css">
+                        <h4 class="title-card">Modern CSS</h4>
+                        <p class="p-card">Master layout systems, animations, and responsive design techniques.</p>
+                        <ul id="list-modern">
+                            <li>Flexbox & Grid
+                            </li>
+                            <li>Animations & transitions</li>
+                            <li>Custom properties</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="content-card">
+                        <img class="img-responsive" src="img/responsive.png" alt="responsive">
+                        <h4 class="title-card">Responsive Design</h4>
+                        <p class="p-card">Create websites that work beautifully on all devices and screen sizes.</p>
+                        <ul id="list-responsive">
+                            <li>Mobile-first approach</li>
+                            <li>Media queries</li>
+                            <li>Responsive images</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="pricing" class="pricing">
+            <div class="start-session">
+                <h3 class="title-section">Choose Your Plan</h3>
+                <p class="p-section">Flexible pricing options for every learning journey</p>
+            </div>
+            <div class="table-pricing">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Plan</th>
+                            <th>Features</th>
+                            <th>Price</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="item-td">
+                                <span class="plan-title">Basic</span> 
+                                <span class="td-subtitle">for begginers</span>
+                            </td>
+                            <td class="features-text">HTML & CSS Basics, 10 Projects</td>
+                            <td class="item-td">
+                                <span class="price-title">$9</span>
+                                <span class="td-subtitle">per month</span>
+                            </td>
+                            <td><button class="button-table">Select Plan</button></td>
+                        </tr>
+                        <tr>
+                            <td class="item-td">
+                                <span class="plan-title">Basic <span id="popular">   Popular</span></span> 
+                                <span class="td-subtitle">Most popular</span>
+                            </td>
+                            <td class="features-text">Everything + Advanced CSS, 50 Projects</td>
+                            <td class="item-td">
+                                <span class="price-title">$29</span>
+                                <span class="td-subtitle">per month</span>
+                            </td>
+                            <td><button class="button-plan-popular">Select Plan</button></td>
+                        </tr>
+                        <tr>
+                            <td class="item-td">
+                                <span class="plan-title">Enterprise</span> 
+                                <span class="td-subtitle">For teams</span>
+                            </td>
+                            <td class="features-text">All features + Team collaboration</td>
+                            <td class="item-td">
+                                <span class="price-title">$99</span>
+                                <span class="td-subtitle">per month</span>
+                            </td>
+                            <td><button class="button-table">Select Plan</button></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="reports">
+            <div class="start-session">
+                <h3 class="title-section">Student Success Stories</h3>
+                <p class="p-section">Hear from our community of learners</p>
+            </div>
+            <div class="card-section">
+                <div class="card-report">
+                    <div class="header-card">
+                        <span id="icon-sj">SJ</span>
+                        <div class="title-card-report">                    
+                            <p ><strong>Sarah Johnson</strong></p>
+                            <p class="p-section">Frontend Developer</p>
+                        </div>
+                    </div>
+
+                    <div class="body-card">
+                        <p><i class="fa-solid fa-quote-left quote-sj"></i>This course transformed my understanding of web development. The practical approach and clear explanations made complex concepts easy to grasp. Highly recommended!</p>
+                    </div>
+                </div>
+
+                <div class="card-report">
+                    <div class="header-card">
+                        <span id="icon-mc">MC</span>
+                        <div class="title-card-report">                    
+                            <p><strong>Michael Chen</strong></p>
+                            <p class="p-section">UX Designer</p>
+                        </div>
+                    </div>
+
+                    <div class="body-card">
+                        <p><i class="fa-solid fa-quote-left quote-mc"></i>As a designer transitioning to code, this platform bridged the gap perfectly. The responsive design modules were particularly valuable for my career growth.</p>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <section id="contact" class="contact">
+            
+            <div class="start-session">
+                <h3 class="title-section">Get In Touch</h3>
+                <p class="p-section">Have questions? We'd love to hear from you.</p>
+            </div>
+
+            <div class="form-contact">
+                <div class="content-form">
+                    <form action="#" method="post">
+                        <label for="name">Your name</label>
+                        <input type="text" name="name" id="name" placeholder="Hugo Moisés">
+                        <label for="email">Email Address</label>
+                        <input type="email" name="email" id="email" placeholder="hugomoises@example.com">
+                        <label for="message">Your Message</label>
+                        <textarea name="message" id="message" placeholder="Tell us what you'd like to learn"></textarea>
+                        <button class="button-form">Send Message</button>
+                    </form>
+                </div>
+            </div>
+
+        </section>
+    </main>
+    <footer>
+        <div class="copy">
+            <li>&copy; 2026 LearnCSS. All rights reserved.</li>
+        </div>
+        <nav class="itens-footer">
+            <ul>
+                <li><a href="#privacy-policy">Privacy Policy</a></li>
+                <li><a href="#Terms">Terms of Service</a></li>
+                <li><a href="#Twitter">Twitter</a></li>
+                <li><a href="#Github">GitHub</a></li>
+            </ul>
+        </nav>
+    </footer>
+    <script src="https://kit.fontawesome.com/c7ba1f85d3.js" crossorigin="anonymous"></script>
+</body>
+</html>
